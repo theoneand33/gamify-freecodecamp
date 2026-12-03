@@ -4,6 +4,11 @@
 
 A Firefox add-on that gives you XP, levels, daily streaks and badges for freeCodeCamp challenges.
 
+## Install
+
+1. Open [Firefox add-ons page for gamify-freecodecamp](https://addons.mozilla.org/en-US/firefox/addon/gamify-freecodecamp/)
+2. Press "Add to Firefox"
+
 ## Install (development)
 
 1. Open `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on** → pick `addon/manifest.json`.
